@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   background-color:#dee2e6 ; 
+   padding: 50px;
+}
+.title1{
+    color: #212529;
+    text-transform: capitalize;
+    text-align: center;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+.line{
+     width:120px ;
+    height:3.5px ;
+    background-color: black;
+    margin: auto;
+    margin-top: 20px;
+}
+section{
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+   width: 950px;
+   gap: 25px;
+   margin: 50px auto; 
+   
+}
+.card{
+    width:115%;
+    height: 290px;  
+    padding: 20px;
+    perspective: 600px;
+}
+.card:hover .card-inner{
+    transform: rotateY(180deg);
+}
+.card-inner{
+    position: relative;
+    transform-style: preserve-3d;
+    transition: all 2s;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+}
+.face{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(0,0,0); 
+}
+.back{
+ transform: rotateY(180deg);   
+}
+.front1{
+    background-image: url(../images/_Пальчиковые\ игры_\ стишок\ для\ малышей.jpeg);
+    background-size: cover;
+}
+.front2{
+    background-image: url(../images/1\ sayısı.jpeg);
+    background-size: cover;
+}
+.front3{
+    background-image: url(../images/5e1a7348-e2ab-4bea-b6d5-c86a90a6205a.jpeg);
+    background-size: cover;
+}
+.front4{
+    background-image: url(../images/c4a1a93f-6c19-48e9-a141-50ec91224197.jpeg);
+    background-size: cover;
+}
+.front5{
+    background-image: url(../images/be8a4020-2e04-479b-aa30-b5464b1127a4.jpeg);
+    background-size: cover;
+}
+.front6{
+    background-image: url(../images/272e5666-c43c-44e2-9b01-7fcf82f15a73.jpeg);
+    background-size: cover;
+}
+.front7{
+    background-image: url(../images/07bfb276-fa3f-4e42-9ac9-9db04730015d.jpeg);
+    background-size: cover;
+}
+.front8{
+    background-image: url(../images/f9af4083-b898-429b-8f64-89d74ea6ba63.jpeg);
+    background-size: cover;
+}
+.back1{
+    background-image: url(../images/0.jpeg);
+    background-size: cover;
+}
+.back2{
+    background-image: url(../images/dzień\ pierwszy.jpeg);
+    background-size: cover;
+}
+.back3{
+    background-image: url(../images/33041cf9-8a88-4a36-95fe-cfca3b8a1a52.jpeg);
+    background-size: cover;
+}
+.back4{
+    background-image: url(../images/ba517bd7-8693-40d1-a7ab-ea1b332b8659.jpeg);
+    background-size: cover;
+}
+.back5{
+    background-image: url(../images/deneme4.jpeg);
+    background-size: cover;
+}
+.back6{
+    background-image: url(../images/1.jpeg);
+    background-size: cover;
+}
+.back7{
+    background-image: url(../images/77fffac4-a990-4fcd-b877-5551d2e8bc91.jpeg);
+    background-size: cover;
+}
+.back8{
+    background-image: url(../images/2238c891-66ad-4d5c-8c0b-60b489c6f06a.jpeg);
+    background-size: cover;
+}
